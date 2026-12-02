@@ -42,17 +42,136 @@
         <a href="#apropos" class="nav-link">À propos</a>
         <a href="#sommaire" class="nav-link">Projets</a>
         <a href="#contact" class="nav-link">Contact</a>
-        <a href="./PORTFOLIO_AMELYS_NEVEU.pdf" download="PORTFOLIO_AMELYS_NEVEU.pdf" class="btn-pill">
+        <a href="./PORTFOLIO_AMELYS_NEVEU.pdf" download="PORTFOLIO_AMELYS_NEVEU.pdf" class="btn-pill btn-pdf">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
             <polyline points="7 10 12 15 17 10"/>
             <line x1="12" y1="15" x2="12" y2="3"/>
           </svg>
-          PDF
+          <span>PDF</span>
         </a>
+        <button
+          type="button"
+          class="burger-btn"
+          id="burger-btn"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Ouvrir le sommaire"
+        >
+          <span class="burger-lines" aria-hidden="true">
+            <span></span>
+            <span></span>
+          </span>
+        </button>
       </nav>
     </div>
   </header>
+
+  <!-- Mobile Sommaire Burger Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="container mobile-drawer-inner">
+      <div class="drawer-quick-links">
+        <a href="#top" data-drawer-link>Accueil</a>
+        <a href="#apropos" data-drawer-link>À propos</a>
+        <a href="#contact" data-drawer-link>Contact</a>
+      </div>
+
+      <div class="drawer-head">
+        <p class="drawer-title">Sommaire</p>
+        <span class="drawer-count">08 projets</span>
+      </div>
+
+      <ol class="drawer-project-list">
+        <li>
+          <a href="#projet-01" class="drawer-project-link" data-drawer-link data-section-ref="projet-01">
+            <span class="drawer-num">01</span>
+            <span class="drawer-meta">
+              <span class="drawer-name">Archives</span>
+              <span class="drawer-sub">UI / UX</span>
+            </span>
+            <img src="./assets/archives-hero.webp" alt="" class="drawer-thumb" loading="lazy" />
+          </a>
+        </li>
+        <li>
+          <a href="#projet-02" class="drawer-project-link" data-drawer-link data-section-ref="projet-02">
+            <span class="drawer-num">02</span>
+            <span class="drawer-meta">
+              <span class="drawer-name">Bureau du Temps</span>
+              <span class="drawer-sub">Édition de datavisualisation</span>
+            </span>
+            <img src="./assets/bureau-hero.webp" alt="" class="drawer-thumb" loading="lazy" />
+          </a>
+        </li>
+        <li>
+          <a href="#projet-03" class="drawer-project-link" data-drawer-link data-section-ref="projet-03">
+            <span class="drawer-num">03</span>
+            <span class="drawer-meta">
+              <span class="drawer-name">Small Bites, Big Gatherings</span>
+              <span class="drawer-sub">Édition : Livre de recettes</span>
+            </span>
+            <img src="./assets/smallbites-hero.webp" alt="" class="drawer-thumb" loading="lazy" />
+          </a>
+        </li>
+        <li>
+          <a href="#projet-04" class="drawer-project-link" data-drawer-link data-section-ref="projet-04">
+            <span class="drawer-num">04</span>
+            <span class="drawer-meta">
+              <span class="drawer-name">What’s Brewing</span>
+              <span class="drawer-sub">Identité visuelle</span>
+            </span>
+            <img src="./assets/brewing-hero.webp" alt="" class="drawer-thumb" loading="lazy" />
+          </a>
+        </li>
+        <li>
+          <a href="#projet-05" class="drawer-project-link" data-drawer-link data-section-ref="projet-05">
+            <span class="drawer-num">05</span>
+            <span class="drawer-meta">
+              <span class="drawer-name">Digital Abstract</span>
+              <span class="drawer-sub">Workshop photographie</span>
+            </span>
+            <img src="./assets/abstract-hero.webp" alt="" class="drawer-thumb" loading="lazy" />
+          </a>
+        </li>
+        <li>
+          <a href="#projet-06" class="drawer-project-link" data-drawer-link data-section-ref="projet-06">
+            <span class="drawer-num">06</span>
+            <span class="drawer-meta">
+              <span class="drawer-name">Le Tigre</span>
+              <span class="drawer-sub">Identité visuelle : GLS</span>
+            </span>
+            <img src="./assets/tigre-hero.webp" alt="" class="drawer-thumb" loading="lazy" />
+          </a>
+        </li>
+        <li>
+          <a href="#projet-07" class="drawer-project-link" data-drawer-link data-section-ref="projet-07">
+            <span class="drawer-num">07</span>
+            <span class="drawer-meta">
+              <span class="drawer-name">Humans Are Trash</span>
+              <span class="drawer-sub">Expérimentation typographique</span>
+            </span>
+            <img src="./assets/trash-hero.webp" alt="" class="drawer-thumb" loading="lazy" />
+          </a>
+        </li>
+        <li>
+          <a href="#projet-08" class="drawer-project-link" data-drawer-link data-section-ref="projet-08">
+            <span class="drawer-num">08</span>
+            <span class="drawer-meta">
+              <span class="drawer-name">Eau de Paris</span>
+              <span class="drawer-sub">Projets professionnels</span>
+            </span>
+            <img src="./assets/edp-hero.webp" alt="" class="drawer-thumb" loading="lazy" />
+          </a>
+        </li>
+      </ol>
+
+      <div class="drawer-footer">
+        <a href="mailto:amelysnev@gmail.com">amelysnev@gmail.com</a>
+        <a href="./PORTFOLIO_AMELYS_NEVEU.pdf" download="PORTFOLIO_AMELYS_NEVEU.pdf" class="btn-outline">
+          Télécharger le PDF complet
+        </a>
+      </div>
+    </div>
+  </div>
 
   <main>
     <!-- Hero -->
@@ -233,8 +352,11 @@
           <li class="index-row" data-reveal>
             <a href="#projet-01" data-preview="./assets/archives-hero.webp">
               <span class="index-num">01</span>
-              <span class="index-name">Archives</span>
-              <span class="index-discipline">UI / UX</span>
+              <span class="index-text-group">
+                <span class="index-name">Archives</span>
+                <span class="index-discipline">UI / UX</span>
+              </span>
+              <img src="./assets/archives-hero.webp" alt="" class="index-mobile-thumb" loading="lazy" />
               <span class="index-arrow" aria-hidden="true">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
               </span>
@@ -243,8 +365,11 @@
           <li class="index-row" data-reveal>
             <a href="#projet-02" data-preview="./assets/bureau-hero.webp">
               <span class="index-num">02</span>
-              <span class="index-name">Bureau du Temps</span>
-              <span class="index-discipline">Édition de datavisualisation</span>
+              <span class="index-text-group">
+                <span class="index-name">Bureau du Temps</span>
+                <span class="index-discipline">Édition de datavisualisation</span>
+              </span>
+              <img src="./assets/bureau-hero.webp" alt="" class="index-mobile-thumb" loading="lazy" />
               <span class="index-arrow" aria-hidden="true">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
               </span>
@@ -253,8 +378,11 @@
           <li class="index-row" data-reveal>
             <a href="#projet-03" data-preview="./assets/smallbites-hero.webp">
               <span class="index-num">03</span>
-              <span class="index-name">Small Bites, Big Gatherings</span>
-              <span class="index-discipline">Édition : Livre de recettes</span>
+              <span class="index-text-group">
+                <span class="index-name">Small Bites, Big Gatherings</span>
+                <span class="index-discipline">Édition : Livre de recettes</span>
+              </span>
+              <img src="./assets/smallbites-hero.webp" alt="" class="index-mobile-thumb" loading="lazy" />
               <span class="index-arrow" aria-hidden="true">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
               </span>
@@ -263,8 +391,11 @@
           <li class="index-row" data-reveal>
             <a href="#projet-04" data-preview="./assets/brewing-hero.webp">
               <span class="index-num">04</span>
-              <span class="index-name">What’s Brewing</span>
-              <span class="index-discipline">Identité visuelle</span>
+              <span class="index-text-group">
+                <span class="index-name">What’s Brewing</span>
+                <span class="index-discipline">Identité visuelle</span>
+              </span>
+              <img src="./assets/brewing-hero.webp" alt="" class="index-mobile-thumb" loading="lazy" />
               <span class="index-arrow" aria-hidden="true">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
               </span>
@@ -273,8 +404,11 @@
           <li class="index-row" data-reveal>
             <a href="#projet-05" data-preview="./assets/abstract-hero.webp">
               <span class="index-num">05</span>
-              <span class="index-name">Digital Abstract</span>
-              <span class="index-discipline">Workshop photographie</span>
+              <span class="index-text-group">
+                <span class="index-name">Digital Abstract</span>
+                <span class="index-discipline">Workshop photographie</span>
+              </span>
+              <img src="./assets/abstract-hero.webp" alt="" class="index-mobile-thumb" loading="lazy" />
               <span class="index-arrow" aria-hidden="true">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
               </span>
@@ -283,8 +417,11 @@
           <li class="index-row" data-reveal>
             <a href="#projet-06" data-preview="./assets/tigre-hero.webp">
               <span class="index-num">06</span>
-              <span class="index-name">Le Tigre</span>
-              <span class="index-discipline">Identité visuelle : GLS</span>
+              <span class="index-text-group">
+                <span class="index-name">Le Tigre</span>
+                <span class="index-discipline">Identité visuelle : GLS</span>
+              </span>
+              <img src="./assets/tigre-hero.webp" alt="" class="index-mobile-thumb" loading="lazy" />
               <span class="index-arrow" aria-hidden="true">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
               </span>
@@ -293,8 +430,11 @@
           <li class="index-row" data-reveal>
             <a href="#projet-07" data-preview="./assets/trash-hero.webp">
               <span class="index-num">07</span>
-              <span class="index-name">Humans Are Trash</span>
-              <span class="index-discipline">Expérimentation typographique</span>
+              <span class="index-text-group">
+                <span class="index-name">Humans Are Trash</span>
+                <span class="index-discipline">Expérimentation typographique</span>
+              </span>
+              <img src="./assets/trash-hero.webp" alt="" class="index-mobile-thumb" loading="lazy" />
               <span class="index-arrow" aria-hidden="true">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
               </span>
@@ -303,8 +443,11 @@
           <li class="index-row" data-reveal>
             <a href="#projet-08" data-preview="./assets/edp-hero.webp">
               <span class="index-num">08</span>
-              <span class="index-name">Eau de Paris</span>
-              <span class="index-discipline">Projets professionnels</span>
+              <span class="index-text-group">
+                <span class="index-name">Eau de Paris</span>
+                <span class="index-discipline">Projets professionnels</span>
+              </span>
+              <img src="./assets/edp-hero.webp" alt="" class="index-mobile-thumb" loading="lazy" />
               <span class="index-arrow" aria-hidden="true">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
               </span>
@@ -896,6 +1039,121 @@
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Side Scrollbar & Interactive Timeline -->
+  <div class="side-rail-backdrop" id="side-rail-backdrop" aria-hidden="true"></div>
+  <aside class="side-rail" id="side-rail" aria-label="Navigation rapide et timeline">
+    <div
+      class="side-rail-scrubber"
+      id="side-rail-scrubber"
+      role="button"
+      tabindex="0"
+      aria-expanded="false"
+      aria-controls="side-rail-timeline"
+      aria-label="Glisser pour défiler rapidement ou toucher pour ouvrir la timeline du sommaire"
+    >
+      <span class="side-rail-track" aria-hidden="true">
+        <span class="side-rail-fill" id="side-rail-fill"></span>
+      </span>
+      <span class="side-rail-thumb" id="side-rail-thumb" aria-hidden="true">
+        <span class="side-rail-code" id="side-rail-code">00</span>
+      </span>
+    </div>
+
+    <div class="side-rail-bubble" id="side-rail-bubble" aria-hidden="true">Portfolio</div>
+
+    <div class="side-rail-timeline" id="side-rail-timeline" aria-hidden="true">
+      <div class="timeline-rail-head">
+        <span class="timeline-rail-title">Sommaire</span>
+        <button type="button" class="timeline-rail-close" id="side-rail-close" aria-label="Refermer la timeline">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+
+      <ol class="timeline-rail-list" id="timeline-rail-list">
+        <li>
+          <a href="#top" class="timeline-node" data-timeline-link data-section-ref="top">
+            <span class="timeline-node-label">Intro</span>
+            <span class="timeline-node-num">00</span>
+            <span class="timeline-node-dot" aria-hidden="true"></span>
+          </a>
+        </li>
+        <li>
+          <a href="#apropos" class="timeline-node" data-timeline-link data-section-ref="apropos">
+            <span class="timeline-node-label">À propos</span>
+            <span class="timeline-node-num">CV</span>
+            <span class="timeline-node-dot" aria-hidden="true"></span>
+          </a>
+        </li>
+        <li>
+          <a href="#projet-01" class="timeline-node" data-timeline-link data-section-ref="projet-01">
+            <span class="timeline-node-label">Archives</span>
+            <span class="timeline-node-num">01</span>
+            <span class="timeline-node-dot" aria-hidden="true"></span>
+          </a>
+        </li>
+        <li>
+          <a href="#projet-02" class="timeline-node" data-timeline-link data-section-ref="projet-02">
+            <span class="timeline-node-label">Bureau du Temps</span>
+            <span class="timeline-node-num">02</span>
+            <span class="timeline-node-dot" aria-hidden="true"></span>
+          </a>
+        </li>
+        <li>
+          <a href="#projet-03" class="timeline-node" data-timeline-link data-section-ref="projet-03">
+            <span class="timeline-node-label">Small Bites</span>
+            <span class="timeline-node-num">03</span>
+            <span class="timeline-node-dot" aria-hidden="true"></span>
+          </a>
+        </li>
+        <li>
+          <a href="#projet-04" class="timeline-node" data-timeline-link data-section-ref="projet-04">
+            <span class="timeline-node-label">What’s Brewing</span>
+            <span class="timeline-node-num">04</span>
+            <span class="timeline-node-dot" aria-hidden="true"></span>
+          </a>
+        </li>
+        <li>
+          <a href="#projet-05" class="timeline-node" data-timeline-link data-section-ref="projet-05">
+            <span class="timeline-node-label">Digital Abstract</span>
+            <span class="timeline-node-num">05</span>
+            <span class="timeline-node-dot" aria-hidden="true"></span>
+          </a>
+        </li>
+        <li>
+          <a href="#projet-06" class="timeline-node" data-timeline-link data-section-ref="projet-06">
+            <span class="timeline-node-label">Le Tigre</span>
+            <span class="timeline-node-num">06</span>
+            <span class="timeline-node-dot" aria-hidden="true"></span>
+          </a>
+        </li>
+        <li>
+          <a href="#projet-07" class="timeline-node" data-timeline-link data-section-ref="projet-07">
+            <span class="timeline-node-label">Humans Are Trash</span>
+            <span class="timeline-node-num">07</span>
+            <span class="timeline-node-dot" aria-hidden="true"></span>
+          </a>
+        </li>
+        <li>
+          <a href="#projet-08" class="timeline-node" data-timeline-link data-section-ref="projet-08">
+            <span class="timeline-node-label">Eau de Paris</span>
+            <span class="timeline-node-num">08</span>
+            <span class="timeline-node-dot" aria-hidden="true"></span>
+          </a>
+        </li>
+        <li>
+          <a href="#contact" class="timeline-node" data-timeline-link data-section-ref="contact">
+            <span class="timeline-node-label">Contact</span>
+            <span class="timeline-node-num">Fin</span>
+            <span class="timeline-node-dot" aria-hidden="true"></span>
+          </a>
+        </li>
+      </ol>
+    </div>
+  </aside>
 
   <!-- Floating cursor preview (Sommaire desktop hover) -->
   <div class="cursor-preview" id="cursor-preview" aria-hidden="true">
